@@ -1,0 +1,125 @@
+Proxima Software License
+Version 1.0
+
+Copyright (c) 2026 LabOSdevTeam
+All rights reserved except as expressly granted below.
+
+1. Scope
+
+This license applies to the Proxima Android client distributed in
+compiled form (including APK files) by the copyright holder under the
+name LabOSdevTeam (the "Licensor"), to the extent that the Licensor
+holds the relevant rights. The client is referred to as the "Software".
+
+Third-party components remain subject to their respective licenses.
+No rights over server-side software, credentials, hosted services,
+or third-party intellectual property are granted by this license.
+
+2. Permissions
+
+Subject to the conditions of this license, the Licensor grants you
+a worldwide, non-exclusive, royalty-free license to:
+
+a. Download, install, and use the Software, including for personal,
+   educational, and professional purposes.
+
+b. Make copies for your own use, inspect, analyze, reverse engineer,
+   and modify the Software for lawful purposes.
+
+c. Distribute substantial modifications of the Software free of charge
+   and for non-commercial purposes, in accordance with Section 3.
+
+The Licensor is under no obligation to publish or provide source code.
+This license does not require you to publish the source code of your
+modifications.
+
+3. Distribution of modified versions
+
+You may publicly distribute a modified version only if all of the
+following conditions are satisfied:
+
+a. The modified version contains meaningful changes to functionality,
+   usability, accessibility, performance, compatibility, security,
+   or other substantive aspects of the Software. Changing only names,
+   logos, icons, credits, or colors does not satisfy this requirement.
+
+b. You preserve the original copyright notices, include a complete
+   copy of this license with the distributed version, and credit the
+   original project in the application and its distribution materials.
+
+   The following attribution, or an equivalent statement, is required:
+
+   "Based on Proxima by LabOSdevTeam.
+    This is an unofficial modified version."
+
+c. You include a link to the official Proxima distribution repository
+   and a clear summary of your modifications.
+
+d. You identify the modified version as unofficial and do not claim
+   or imply that it is an official release, endorsed by the Licensor,
+   or developed entirely by you.
+
+e. You retain the terms of this license for the original Software
+   included in your modified version. You may choose separate terms
+   for your own original additions, provided they do not diminish
+   the rights or protections applicable to the original Software.
+
+4. Restrictions
+
+Unless separately authorized in writing by the Licensor, you may not:
+
+a. Publicly redistribute unmodified copies of the Software outside
+   the official distribution channels. Sharing links to official
+   downloads is permitted.
+
+b. Sell, charge for access to, or otherwise commercially monetize
+   the redistribution of the Software or builds derived from it.
+   Using the Software itself in a professional or commercial setting
+   is not prohibited by this provision.
+
+c. Remove or falsify original copyright or attribution notices,
+   represent the original Software as your own work, or distribute
+   misleading copies under the identity of the official project.
+
+d. Use the Software's name or branding in a manner that suggests
+   official affiliation, sponsorship, or endorsement without consent.
+   Accurate descriptive references and required attribution are
+   permitted.
+
+5. Ownership and reserved rights
+
+The Licensor retains all intellectual property rights in the original
+Software that the Licensor owns. You retain any rights you hold in your
+own original contributions. No ownership of the original Software is
+transferred under this license.
+
+All rights not expressly granted remain reserved. This license does not
+limit rights independently granted by applicable law, third-party
+licenses, or the applicable repository hosting platform's terms.
+
+6. Termination
+
+The permissions granted to you under this license terminate if you
+materially violate its conditions and fail to remedy the violation
+within 30 days of becoming aware of it. Mandatory rights under
+applicable law are unaffected.
+
+7. Disclaimer and limitation of liability
+
+To the maximum extent permitted by applicable law, the Software is
+provided "AS IS" and "AS AVAILABLE", without warranties of any kind,
+whether express or implied.
+
+To the maximum extent permitted by applicable law, the Licensor is
+not liable for damages arising from use of, inability to use, or
+modification of the Software.
+
+Nothing in this license excludes liability or limits consumer or
+other statutory rights where such exclusion or limitation is
+prohibited by applicable law.
+
+8. Severability
+
+If any provision of this license is held invalid or unenforceable,
+the remaining provisions shall continue to apply to the extent
+permitted by applicable law.
